@@ -416,6 +416,14 @@
     Stimmt die Zeichenfolge überein, ist die Datei unverändert.
   </div>
 
+  <!-- OUI-UPDATE HINWEIS -->
+  <div class="section-title">🔧 Hinweis zum OUI-Update</div>
+  <div class="info-box">
+    Auf manchen Rechnern bricht das OUI-Update mit einer englischen Meldung zu einem Zertifikatsfehler ab. Dann fehlt in Windows ein Stammzertifikat, das Windows erst bei Bedarf nachlädt. <strong>Abhilfe:</strong> Drücken Sie Windows-Taste + R, geben Sie die folgende Zeile ein und bestätigen Sie mit Enter. Ein Fenster öffnet sich kurz und schließt sich wieder. Starten Sie danach das OUI-Update erneut.<br>
+    <span class="hash">curl.exe -sI https://standards-oui.ieee.org/oui/oui.csv</span><br>
+    Das Programm arbeitet auch ohne Update mit der mitgelieferten Herstellerliste. Die nächste Version erledigt diesen Schritt selbst. Einzelheiten stehen auf <a href="https://github.com/SattlerIT/sit-lanscanner/issues" target="_blank" style="color:inherit">GitHub</a>.
+  </div>
+
   <!-- HAFTUNGSAUSSCHLUSS -->
   <div class="section-title">⚖ Haftungsausschluss</div>
   <div class="warn-box">

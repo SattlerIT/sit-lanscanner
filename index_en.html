@@ -416,6 +416,14 @@
     If the value matches, the file is unchanged.
   </div>
 
+  <!-- OUI UPDATE NOTE -->
+  <div class="section-title">🔧 Note on the OUI update</div>
+  <div class="info-box">
+    On some computers the OUI update stops with an error message about a certificate. In that case a root certificate is missing in Windows, which Windows only loads when it is needed. <strong>Remedy:</strong> press Windows key + R, enter the following line and confirm with Enter. A window opens briefly and closes again. Then start the OUI update again.<br>
+    <span class="hash">curl.exe -sI https://standards-oui.ieee.org/oui/oui.csv</span><br>
+    The program also works without the update, using the manufacturer list supplied with it. The next version takes care of this step itself. Details on <a href="https://github.com/SattlerIT/sit-lanscanner/issues" target="_blank" style="color:inherit">GitHub</a>.
+  </div>
+
   <!-- DISCLAIMER -->
   <div class="section-title">⚖ Disclaimer</div>
   <div class="warn-box">
