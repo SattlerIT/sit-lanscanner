@@ -407,11 +407,11 @@
   <!-- SECURITY NOTE -->
   <div class="section-title">🛡 Note on antivirus software &amp; SmartScreen</div>
   <div class="info-box">
-    The S-IT LAN Device Scanner is an independently developed Windows program without a purchased signature. Windows SmartScreen or an antivirus program may therefore classify the file as unknown when it is first started. The message only means that Windows does not know the file yet. When the setup is started for the first time, the antivirus software checks the new file thoroughly; this can take up to a minute before the window appears.
+    The S-IT LAN Device Scanner is an independently developed Windows program without a purchased signature. Windows SmartScreen or an antivirus program may therefore classify the file as unknown when it is first started. The message only means that Windows does not know the file yet. When the setup is started for the first time, the antivirus software checks the new file thoroughly; this can take up to a minute before the window appears. The second start is fast.
   </div>
   <div class="ok-box">
     <strong>How to recognise the genuine file:</strong> Download the program only from this page or from the <a href="https://github.com/SattlerIT/sit-lanscanner/releases" style="color:inherit">release section on GitHub</a>. The file <strong>sit-lsc-V4-2_latest.zip</strong> has the checksum (SHA-256):<br>
-    <span class="hash">582ffebff872b9396d9847697c7e8a54083147fd9a7a7973b2a4f0857e6b4cf2</span><br>
+    <span class="hash">f5fbfae9d06a93e04b607bb522bae9357a04151b4e0035135b96511fc25ca92a</span><br>
     To check it, open PowerShell in the folder where the file is located: <span class="hash">Get-FileHash .\sit-lsc-V4-2_latest.zip</span><br>
     If the value matches, the file is unchanged.
   </div>
@@ -419,9 +419,9 @@
   <!-- OUI UPDATE NOTE -->
   <div class="section-title">🔧 Note on the OUI update</div>
   <div class="info-box">
-    On some computers the OUI update stops with an error message about a certificate. In that case a root certificate is missing in Windows, which Windows only loads when it is needed. <strong>Remedy:</strong> press Windows key + R, enter the following line and confirm with Enter. A window opens briefly and closes again. Then start the OUI update again.<br>
-    <span class="hash">curl.exe -sI https://standards-oui.ieee.org/oui/oui.csv</span><br>
-    The program also works without the update, using the manufacturer list supplied with it. The next version takes care of this step itself. Details on <a href="https://github.com/SattlerIT/sit-lanscanner/issues" target="_blank" style="color:inherit">GitHub</a>.
+    On some computers the OUI update stopped with an error message about a certificate. <strong>This is fixed in the current download (since 5 December 2026).</strong> If you installed the earlier version, simply install the new setup over it; your settings and own data are retained.<br>
+    Without reinstalling, this also works: press Windows key + R, enter the following line and confirm with Enter. A window opens briefly and closes again. Then start the OUI update again.<br>
+    <span class="hash">curl.exe -sI https://standards-oui.ieee.org/oui/oui.csv</span>
   </div>
 
   <!-- DISCLAIMER -->

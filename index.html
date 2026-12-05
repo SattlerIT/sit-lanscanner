@@ -407,11 +407,11 @@
   <!-- SICHERHEITSHINWEIS -->
   <div class="section-title">🛡 Hinweis zu Virenscannern &amp; SmartScreen</div>
   <div class="info-box">
-    Der S-IT LAN Device Scanner ist ein unabhängig entwickeltes Windows-Programm ohne gekaufte Signatur. Windows SmartScreen oder ein Virenscanner stufen die Datei deshalb beim ersten Start mitunter als unbekannt ein. Die Meldung sagt nur, dass Windows die Datei noch nicht kennt. Beim ersten Start des Setups prüft der Virenschutz die neue Datei gründlich; das kann bis zu einer Minute dauern, bevor das Fenster erscheint.
+    Der S-IT LAN Device Scanner ist ein unabhängig entwickeltes Windows-Programm ohne gekaufte Signatur. Windows SmartScreen oder ein Virenscanner stufen die Datei deshalb beim ersten Start mitunter als unbekannt ein. Die Meldung sagt nur, dass Windows die Datei noch nicht kennt. Beim ersten Start des Setups prüft der Virenschutz die neue Datei gründlich; das kann bis zu einer Minute dauern, bevor das Fenster erscheint. Beim zweiten Start geht es schnell.
   </div>
   <div class="ok-box">
     <strong>So erkennen Sie die echte Datei:</strong> Laden Sie das Programm ausschließlich von dieser Seite oder aus dem <a href="https://github.com/SattlerIT/sit-lanscanner/releases" style="color:inherit">Release-Bereich auf GitHub</a>. Die Datei <strong>sit-lsc-V4-2_latest.zip</strong> hat die Prüfsumme (SHA-256):<br>
-    <span class="hash">582ffebff872b9396d9847697c7e8a54083147fd9a7a7973b2a4f0857e6b4cf2</span><br>
+    <span class="hash">f5fbfae9d06a93e04b607bb522bae9357a04151b4e0035135b96511fc25ca92a</span><br>
     Sie prüfen das in der PowerShell, in dem Ordner, in dem die Datei liegt: <span class="hash">Get-FileHash .\sit-lsc-V4-2_latest.zip</span><br>
     Stimmt die Zeichenfolge überein, ist die Datei unverändert.
   </div>
@@ -419,9 +419,9 @@
   <!-- OUI-UPDATE HINWEIS -->
   <div class="section-title">🔧 Hinweis zum OUI-Update</div>
   <div class="info-box">
-    Auf manchen Rechnern bricht das OUI-Update mit einer englischen Meldung zu einem Zertifikatsfehler ab. Dann fehlt in Windows ein Stammzertifikat, das Windows erst bei Bedarf nachlädt. <strong>Abhilfe:</strong> Drücken Sie Windows-Taste + R, geben Sie die folgende Zeile ein und bestätigen Sie mit Enter. Ein Fenster öffnet sich kurz und schließt sich wieder. Starten Sie danach das OUI-Update erneut.<br>
-    <span class="hash">curl.exe -sI https://standards-oui.ieee.org/oui/oui.csv</span><br>
-    Das Programm arbeitet auch ohne Update mit der mitgelieferten Herstellerliste. Die nächste Version erledigt diesen Schritt selbst. Einzelheiten stehen auf <a href="https://github.com/SattlerIT/sit-lanscanner/issues" target="_blank" style="color:inherit">GitHub</a>.
+    Auf manchen Rechnern brach das OUI-Update mit einer englischen Meldung zu einem Zertifikatsfehler ab. <strong>Mit dem aktuellen Download (seit 05.12.2026) ist das behoben.</strong> Wer die frühere Fassung installiert hat, installiert das neue Setup einfach darüber; Einstellungen und eigene Daten bleiben erhalten.<br>
+    Ohne Neuinstallation geht es auch so: Drücken Sie Windows-Taste + R, geben Sie die folgende Zeile ein und bestätigen Sie mit Enter. Ein Fenster öffnet sich kurz und schließt sich wieder. Starten Sie danach das OUI-Update erneut.<br>
+    <span class="hash">curl.exe -sI https://standards-oui.ieee.org/oui/oui.csv</span>
   </div>
 
   <!-- HAFTUNGSAUSSCHLUSS -->
