@@ -49,7 +49,7 @@ Aktuelle Version im [Release-Bereich](https://github.com/SattlerIT/sit-lanscanne
 Prüfsumme (SHA-256) von `sit-lsc-V4-2_latest.zip`:
 
 ```
-797c3a7b9510706e432f5c5d1b79845b840252b784dc0d9c66400741b42b3874
+f5fbfae9d06a93e04b607bb522bae9357a04151b4e0035135b96511fc25ca92a
 ```
 
 Prüfen in der PowerShell, im Ordner der Datei: `Get-FileHash .\sit-lsc-V4-2_latest.zip`
